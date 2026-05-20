@@ -1,0 +1,2 @@
+DateChecked,OrderNumber,QuotePosition,DeviceModel,IMEI,RFID,CurrentRampStage,PhysicalStage,ExpectedStage,WipeStatus,LockStatus,RepairStatus,ReadyForSaleStatus,NoteFormatCorrect,ExceptionFound,RiskRating,Owner,ActionRequired,Status,DateClosed
+,,,,,,,,,,,,,,,,,,,

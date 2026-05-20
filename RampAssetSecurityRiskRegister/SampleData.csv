@@ -1,0 +1,6 @@
+DateChecked,OrderNumber,QuotePosition,DeviceModel,IMEI,RFID,CurrentRampStage,PhysicalStage,ExpectedStage,WipeStatus,LockStatus,RepairStatus,ReadyForSaleStatus,NoteFormatCorrect,ExceptionFound,RiskRating,Owner,ActionRequired,Status,DateClosed
+2026-05-20,ORD1001,1,iPhone 13,356789123456789,RFID001,ReadyForSale,ReadyForSale,ReadyForSale,Missing,Unlocked,Ready,Yes,Yes,Device ready for sale but wipe status missing,High,Repair/Admin Team,Confirm wipe evidence,Open,
+2026-05-20,ORD1002,2,iPhone 12,356789123456780,RFID002,Repair,Repair,Repair,NotRequired,Unlocked,Repair,No,No,Repair device missing R-IMEI note,Medium,India/RAMP Team,Update note column with R-IMEI,Open,
+2026-05-20,ORD1003,3,Samsung S21,356789123456781,RFID003,ReadyForSale,Repair,ReadyForSale,Complete,Unknown,Ready,Yes,Yes,Device stage in RAMP does not match physical location,High,Warehouse Team,Move device or update RAMP stage,Open,
+2026-05-20,ORD1004,4,iPhone 14,356789123456782,RFID004,ReadyForSale,ReadyForSale,ReadyForSale,Complete,Unknown,Ready,Yes,Yes,Device ready for sale but lock status unknown,High,Repair/Admin Team,Confirm lock status,Open,
+2026-05-20,ORD1005,5,Google Pixel 7,356789123456783,,Received,Received,Received,NotRequired,Unknown,Pending,No,Yes,Missing RFID,Medium,RFID Operator,Link RFID to device,Open,
